@@ -126,7 +126,7 @@ export const bodyTranslations = {
           company: "Level End Yazılım A.Ş",
           role: "Full-Stack Developer",
           type: "Full Time",
-          period: "Februrary 2026 — May 2026",
+          period: "Februrary 2026 — November 2026",
           current: false,
         },
         {
@@ -224,7 +224,8 @@ export const bodyTranslations = {
         messagePlaceholder: "Tell me about your project or idea...",
         submit: "Send Message",
         sending: "Sending...",
-        success: "Thank you! Your message has been sent. I'll get back to you soon.",
+        success:
+          "Thank you! Your message has been sent. I'll get back to you soon.",
         errorInvalid:
           "Please check the fields: name must be at least 2 characters, email must be valid and message at least 10 characters.",
         errorRateLimited:
@@ -314,7 +315,7 @@ export const bodyTranslations = {
           company: "Level End Yazılım A.Ş",
           role: "Full-Stack Geliştirici",
           type: "Full Time",
-          period: "Şubat 2026 — Mayıs 2026",
+          period: "Şubat 2026 — Kasım 2026",
           current: false,
         },
         {
@@ -412,7 +413,8 @@ export const bodyTranslations = {
         messagePlaceholder: "Projenizden veya fikrinizden bahsedin...",
         submit: "Mesajı Gönder",
         sending: "Gönderiliyor...",
-        success: "Teşekkürler! Mesajınız iletildi, en kısa sürede dönüş yapacağım.",
+        success:
+          "Teşekkürler! Mesajınız iletildi, en kısa sürede dönüş yapacağım.",
         errorInvalid:
           "Lütfen alanları kontrol edin: ad en az 2 karakter, e-posta geçerli ve mesaj en az 10 karakter olmalı.",
         errorRateLimited:
